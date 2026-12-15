@@ -1,6 +1,6 @@
 # Grupo19. Actividad grupal: Análisis de expresión diferencial de genes relacionados con la obesidad mediante RNA-seq 
 
-**Repositorio del flujo de trabajo para la actividad grupal 
+**Repositorio del flujo de trabajo para la actividad grupal** 
 
 El presente repositorio GitHub tiene como objetivo recopilar la información generada por el grupo para resolver la actividad grupal de la 
 asignatura de Secuenciación y Ómicas de próxima generación. Para ello se realizó el análisis de la expresion diferencial de genes 
@@ -14,7 +14,7 @@ El repositorio se encuentra dividido en carpetas para cada uno de los pasos real
 
 Cada carpeta de metodología cuenta con su propio README.md en el cual se guarda el código y explicacion generada por cada integrante para el seguimiento de su actividad. 
 
-A continuación se muestra la estructura general del repositorio:
+-> A continuación se muestra la estructura general del repositorio:
 
 ```
 grupo19.analisis.dge.actividadgrupal/
