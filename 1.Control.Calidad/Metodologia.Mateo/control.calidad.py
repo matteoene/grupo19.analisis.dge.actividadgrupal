@@ -4,7 +4,6 @@ Descripción: Paso de Control de calidad-Descripciòn del codigo.
 Autor: Mateo Eliezer Correa Narvàez
 
 """
-
 # <--- EXPLICACION DEL CODIGO PASO A PASO ---> #
 
 # 1. Crear una carpeta para guardar los informes de control de calidad generados por el programa 
