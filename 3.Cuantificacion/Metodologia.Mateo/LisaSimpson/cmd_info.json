@@ -1,0 +1,8 @@
+{
+  "salmon_version": "2.13.0",
+  "alignments": "Cuantificacion/BAM/LisaSimpson.bam",
+  "targets": "Referencia.fasta",
+  "libType": "A",
+  "output": "Cuantificacion/LisaSimpson",
+  "auxDir": "aux_info"
+}

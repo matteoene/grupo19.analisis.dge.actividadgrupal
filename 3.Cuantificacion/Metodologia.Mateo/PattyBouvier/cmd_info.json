@@ -1,0 +1,8 @@
+{
+  "salmon_version": "2.13.0",
+  "alignments": "Cuantificacion/BAM/PattyBouvier.bam",
+  "targets": "Referencia.fasta",
+  "libType": "A",
+  "output": "Cuantificacion/PattyBouvier",
+  "auxDir": "aux_info"
+}
