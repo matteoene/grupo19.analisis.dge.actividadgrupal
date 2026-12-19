@@ -1,0 +1,10 @@
+salmon (rust port, alignment mode) v2.13.0
+start: Tue Dec 15 23:41:51 2026
+end:   Tue Dec 15 23:41:51 2026
+library type: A
+mapping type: alignment
+observed fragments: 1264
+aligned and strand-compatible (quantified): 1264
+compatible rate: 100.0000%
+number of equivalence classes: 784
+fragment length mean (sd): 173.26 (17.78)
