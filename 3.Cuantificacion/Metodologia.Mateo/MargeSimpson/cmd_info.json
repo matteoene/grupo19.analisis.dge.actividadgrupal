@@ -1,8 +1,0 @@
-{
-  "salmon_version": "2.13.0",
-  "alignments": "Cuantificacion/BAM/MargeSimpson.bam",
-  "targets": "Referencia.fasta",
-  "libType": "A",
-  "output": "Cuantificacion/MargeSimpson",
-  "auxDir": "aux_info"
-}
