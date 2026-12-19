@@ -1,0 +1,13 @@
+Sample	Top overrepresented sequence	Sum of remaining overrepresented sequences
+BartSimpson_R1	0.15	1.05
+BartSimpson_R2	0.15	1.05
+LisaSimpson_R1	0.15	0.44999999999999996
+LisaSimpson_R2	0.15	0.6
+MaggieSimpson_R1	0.15	0.29999999999999993
+MaggieSimpson_R2	0.15	0.6
+MargeSimpson_R1	0.15	0.9
+MargeSimpson_R2	0.3	1.0499999999999998
+PattyBouvier_R1	0.15	0.9
+PattyBouvier_R2	0.15	0.9
+SelmaBouvier_R1	0.15	0.29999999999999993
+SelmaBouvier_R2	0.15	1.05

@@ -1,0 +1,8 @@
+{
+  "salmon_version": "2.13.0",
+  "alignments": "Cuantificacion/BAM/MaggieSimpson.bam",
+  "targets": "Referencia.fasta",
+  "libType": "A",
+  "output": "Cuantificacion/MaggieSimpson",
+  "auxDir": "aux_info"
+}
