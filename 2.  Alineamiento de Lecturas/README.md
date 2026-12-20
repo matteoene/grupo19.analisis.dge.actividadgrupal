@@ -1,3 +1,9 @@
 ### Alineamiento de lecturas
 
-Se utilizaron **Bowtie2 y Salmon** para el procesamiento y alineamiento de las muestras. Bowtie2 permite alinear las lecturas de secuenciación con una secuencia de referencia, mientras que Salmon utiliza pseudoalineamiento para estimar la abundancia de transcritos. Ambas herramientas permiten procesar datos de secuenciación para su posterior análisis transcriptómico.
+### Metodología 1: Alineamiento y cuantificación con Salmon
+
+Se utilizó **Salmon** para realizar el pseudoalineamiento de las lecturas y estimar la abundancia de transcritos, permitiendo obtener datos para el análisis de expresión génica.
+
+### Metodología 2: Alineamiento con Bowtie2
+
+Se empleó **Bowtie2** para alinear las lecturas de secuenciación contra una secuencia de referencia, identificando las regiones de correspondencia para los análisis transcriptómicos posteriores.
