@@ -1,7 +1,7 @@
 """
 Script: alineamiento.salmon.py
 Descripción: Paso de cuantificación/alineamiento de lecturas pareadas sobre el transcriptoma de referencia con Salmon.
-Autor: Mateo Eliezer Correa Narvàez
+Autor: Kimberly Naomi Gavilanes Armijos
 
 """
 
