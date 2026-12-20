@@ -1,0 +1,21 @@
+** Bibliografía **
+
+1.	Waterhouse EG, Xu B. The skinny on brain-derived neurotrophic factor: evidence from animal models to  GWAS. J Mol Med (Berl). 
+       2013;91(11):1241-1247. doi:10.1007/s00109-013-1071-8
+2.	Mitu I, Ivanov I, Dragoș L, et al. Towards Precision Medicine in Obesity: Genetic Copy Number Variations Profiling Linked to Specific Metabolic Dysregulation Patterns. 
+       Int J Mol Sci. 2025;26(10):4782. doi:10.3390/ijms26104782
+3.	Yeo GSH, Connie Hung CC, Rochford J, et al. A de novo mutation affecting human TrkB associated with severe obesity and developmental delay. Nat Neurosci. 
+       2004;7(11):1187-1189. doi:10.1038/nn1336
+4.  Farzand A, Rohin MAK, Awan SJ, Ahmad AMR, Akram H, Saleem T, Imran MM. Nutrigenomics of Obesity: Integrating Genomics, Epigenetics, and Diet–Microbiome Interactions for Precision Nutrition. Life. 
+       2025;15(11):1658. doi:10.3390/life15111658 
+5.  Kogelman LJA, et al. Cadm2 regulates body weight and energy homeostasis in mice. Mol Metab. 
+       2018;8:180-188. doi:10.1016/j.molmet.2017.11.010. 
+6.  Metzger R, et al. A human obesity-associated MC4R mutation with defective Gq/11α signaling leads to hyperphagia in mice. J Clin Invest. 
+       2024;134(4):e165418. doi:10.1172/JCI165418. 
+7.	Imangaliyeva A, Sikhayeva N, Bolatov A, et al. Genetic Insights into Severe Obesity: A Case Study of MC4R Variant Identification  and Clinical Implications. Genes (Basel). 
+       2025;16(5). doi:10.3390/genes16050508
+8.	An JJ, Kinney CE, Tan JW, Liao GY, Kremer EJ, Xu B. TrkB-expressing paraventricular hypothalamic neurons suppress appetite through multiple neurocircuits. Nat Commun. 
+       2020;11(1):1729. doi:10.1038/s41467-020-15537-w
+9.	Münzberg H, Heymsfield SB. New Insights into the Regulation of Leptin Gene Expression. Cell Metab. 
+       2019;29(5):1013-1014. doi:10.1016/j.cmet.2019.04.005
+
