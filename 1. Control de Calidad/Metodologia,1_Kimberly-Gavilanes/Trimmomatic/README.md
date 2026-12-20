@@ -1,3 +1,8 @@
+
+### Control de calidad y filtrado de lecturas
+
+Se utilizó **Trimmomatic** para realizar la limpieza y el filtrado de las lecturas de secuenciación (FASTQ), eliminando adaptadores, bases de baja calidad y lecturas demasiado cortas. Este procedimiento permitió obtener secuencias de mejor calidad para los análisis posteriores de alineamiento y cuantificación.
+
 Sobre los archivos de lecturas pareadas (`*_R1.fastq.gz` y `*_R2.fastq.gz`), se creó el directorio `Trimmed/` y se ejecutó **Trimmomatic** en modo pareado (`PE`, `-threads 2`) mediante un bucle automatizado en Bash. Se aplicaron los siguientes parámetros de corte y filtrado:
 
 | Parámetro | Corte aplicado | Justificación técnica |
