@@ -1,6 +1,6 @@
 """
 Script: expresion.diferencial.limma.voom.R
-Descripción: Análisis de expresión diferencial entre los grupos Normopeso y Obeso2 mediante limma-voom. 
+Descripción: Análisis de expresión diferencial entre los grupos Obeso2 y Normopesos mediante limma-voom. 
 Autor: Kimberly Naomi Gavilanes Armijos
 """
 
