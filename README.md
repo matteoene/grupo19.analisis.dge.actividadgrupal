@@ -16,37 +16,6 @@ Cada carpeta de metodología cuenta con su propio README.md en el cual se guarda
 
 -> A continuación se muestra la estructura general del repositorio:
 
-```
-grupo19.analisis.dge.actividadgrupal/
-├── 1.Control.Calidad/
-│   ├── Metodologia.Kimberly/
-│   │   └── README.md
-│   ├── Metodologia.Mateo/
-│   │   └── README.md
-│   └── README.md
-├── 2.Alineamiento/
-│   ├── Metodologia.Kimberly/
-│   │   └── README.md
-│   ├── Metodologia.Mateo/
-│   │   └── README.md
-│   └── README.md
-├── 3.Cuantificacion/
-│   ├── Metodologia.Kimberly/
-│   │   └── README.md
-│   ├── Metodologia.Mateo/
-│   │   └── README.md
-│   └── README.md
-├── 4.Analisis.Expresion.Visualizacion/
-│   ├── Metodologia.Kimberly/
-│   │   └── README.md
-│   ├── Metodologia.Mateo/
-│   │   └── README.md
-│   └── README.md
-├── 5.Enriquecimiento/
-│   └── README.md
-├── LICENSE
-└── README.md
 
-```
 
 
