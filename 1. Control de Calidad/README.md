@@ -1,16 +1,13 @@
-### Control de calidad de las secuencias
+### Control de calidad y limpieza de las secuencias
 
-### Metodología 1: Control de calidad con Trimmomatic
+#### Metodología 1: Limpieza y filtrado con Trimmomatic
 
-Se utilizó **Trimmomatic** para evaluar y mejorar la calidad de las lecturas de secuenciación, mediante la eliminación de adaptadores y bases de baja calidad.
+Se utilizó **Trimmomatic** para realizar la limpieza y el filtrado de las lecturas de secuenciación, mediante la eliminación de adaptadores y bases de baja calidad. 
 
-### Metodología 2: Evaluación de calidad con FastQC y MultiQC
+#### Metodología 2: Evaluación de calidad con FastQC y MultiQC
 
-Se emplearon **FastQC y MultiQC** para analizar y visualizar la calidad de las lecturas, identificando posibles errores, adaptadores y problemas en las secuencias.
-
-
-
+Se emplearon **FastQC y MultiQC** para evaluar y visualizar la calidad de las lecturas de secuenciación, considerando parámetros como la calidad de las bases, la presencia de adaptadores y la distribución de longitudes.
 
 ### Filtrado de secuencias
 
-En el apartado de filtrado no se realizaron modificaciones, debido a que las secuencias presentaban una buena calidad desde el inicio. Además, al tratarse de datos simulados, estos ya cumplían con los criterios de calidad necesarios para continuar con el análisis, por lo que no fue necesario aplicar procesos adicionales de filtrado.
+No se realizaron modificaciones adicionales en el apartado de filtrado, debido a que las secuencias presentaban una buena calidad inicial. Además, al tratarse de datos simulados, cumplían con los criterios de calidad necesarios para continuar con el análisis. Por tanto, no fue necesario aplicar procesos complementarios de filtrado.
