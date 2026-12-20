@@ -1,28 +1,20 @@
 """
-Script: expresion.diferencial.limma.voom.R
-Descripción: Importación de cuantificaciones de Salmon a nivel génico, análisis de expresión diferencial con limma-voom y generación de gráficos diagnósticos y exploratorios (PCA, Volcano y Heatmap) para el Grupo 19.
+Script: cuantificacion_tximport.R
+Descripción: Importación y cuantificación de la abundancia de transcritos de seis muestras mediante Salmon y tximport
 Autor: Kimberly Naomi Gavilanes Armijos
 
 """
+# <--- EXPLICACIÓN DEL CÓDIGO PASO A PASO ---> #
 
-# <--- EXPLICACION DEL CODIGO PASO A PASO ---> #
+# 1. Instalar y cargar el paquete necesario (BiocManager y tximport)
 
-# 1. Instalar y cargar los paquetes necesarios (BiocManager, tximport, limma y edgeR)
+> BiocManager::install("tximport", ask = FALSE, update = FALSE)
+# Instala tximport desde Bioconductor, necesario para importar y resumir los resultados de Salmon.
 
-> list.files(recursive = TRUE) # lista de forma recursiva los archivos disponibles en el directorio actual
-> if (!requireNamespace("BiocManager", quietly = TRUE)) {
->   install.packages("BiocManager")
-> } # verifica si BiocManager está instalado y, si no, lo instala desde CRAN
-> BiocManager::install(c("tximport", "limma", "edgeR"), ask = FALSE, update = FALSE) # instala los paquetes de Bioconductor necesarios sin pedir confirmación interactiva
-> library(tximport) # carga tximport para resumir abundancias de transcritos a nivel de gen
-> library(limma) # carga limma para el modelado lineal y la prueba empírica de Bayes (eBayes)
-> library(edgeR) # carga edgeR para crear el objeto DGEList, filtrar genes y calcular factores de normalización TMM
+> library(tximport)
+# Carga tximport para trabajar con los archivos de cuantificación y obtener datos de expresión a nivel génico.
 
-# Nota. Solo se requiere instalar los paquetes una vez; en ejecuciones posteriores basta con cargar las librerías (library(...)).
-
-# 2. Establecer el directorio de trabajo y asociar los archivos quant.sf a cada muestra del Grupo 19
-
-> setwd("C:/Users/User/Downloads/Grupo 19") # fija el directorio de trabajo donde se encuentran los archivos de cuantificación y tx2gene.csv
+# 2. Identificar los archivos de cuantificación de Salmon
 
 > archivos_quant <- c(
 >   BartSimpson   = "quant.sf",
@@ -31,17 +23,23 @@ Autor: Kimberly Naomi Gavilanes Armijos
 >   MargeSimpson  = "quant (3).sf",
 >   PattyBouvier  = "quant (4).sf",
 >   SelmaBouvier  = "quant (5).sf"
-> ) # crea un vector con nombre que enlaza cada muestra con su archivo quant.sf correspondiente
+> )
 
-> print(file.exists(archivos_quant)) # comprueba que los 6 archivos existan en la carpeta de trabajo (debe devolver 6 valores TRUE)
+# Se asignan los archivos quant.sf a cada una de las seis muestras, identificándolos con sus respectivos nombres.
 
-# Nota. En el Grupo 19, las muestras Normopeso son BartSimpson, LisaSimpson y MaggieSimpson, y las muestras Obeso2 son MargeSimpson, PattyBouvier y SelmaBouvier.
-# Verifica siempre que cada archivo quant.sf esté asignado a la muestra correcta antes de continuar.
+# 3. Comprobar la existencia de los archivos
 
-# 3. Cuantificación a nivel de gen con tximport
-#Actividad grupal
+> print(file.exists(archivos_quant))
 
-> tx2gene <- read.csv("tx2gene.csv", stringsAsFactors = FALSE) # lee la tabla de correspondencia entre identificadores de transcrito y gen
+# Verifica que los seis archivos de cuantificación estén disponibles en el directorio de trabajo.
+
+# 4. Importar la tabla de correspondencia transcrito-gen
+
+> tx2gene <- read.csv("tx2gene.csv", stringsAsFactors = FALSE)
+
+# Se carga la tabla que relaciona los identificadores de transcritos con sus respectivos genes, necesaria para resumir la expresión a nivel génico.
+
+# 5. Importar y cuantificar la expresión génica con tximport
 
 > txi <- tximport(
 >   archivos_quant,
@@ -49,9 +47,11 @@ Autor: Kimberly Naomi Gavilanes Armijos
 >   tx2gene = tx2gene,
 >   ignoreTxVersion = FALSE,
 >   countsFromAbundance = "lengthScaledTPM"
-> ) # importa los resultados de Salmon y agrupa los valores a nivel de gen usando lengthScaledTPM
+> )
 
-# Nota. type = "salmon" indica el formato de entrada de cuantificación; tx2gene mapea cada transcrito a su gen;
-# ignoreTxVersion = FALSE mantiene los identificadores de versión tal como figuran en tx2gene y los quant.sf;
-# countsFromAbundance = "lengthScaledTPM" genera conteos escalados por longitud de transcrito y tamaño de librería.
+# Se utiliza tximport para importar los resultados de Salmon y resumir la abundancia de transcritos a nivel de gen. 
+# El parámetro lengthScaledTPM permite obtener estimaciones de conteo ajustadas por la longitud de los transcritos y basadas en TPM, 
+# facilitando su utilización en análisis posteriores de expresión diferencial.
 
+
+ 
